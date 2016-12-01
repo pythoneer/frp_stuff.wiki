@@ -12,6 +12,9 @@ https://gist.github.com/staltz/868e7e9bc2a7b8c1f754
 ####Overview of Reactive GUI Programming
 http://www.eugenkiss.com/b/overview-of-reactive-gui-programming/
 
+####elm?
+https://www.seas.harvard.edu/sites/default/files/files/archived/Czaplicki.pdf
+
 ###papers MS research
 ####Genuinely Functional User Interfaces (Antony Courtney, Conal Elliott)
 http://haskell.cs.yale.edu/wp-content/uploads/2011/02/genuinely-functional-guis.pdf
